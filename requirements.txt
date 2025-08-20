@@ -1,0 +1,20 @@
+# Core
+pandas
+numpy
+
+# Captions YouTube
+youtube-transcript-api
+
+# Procesamiento de texto
+tiktoken
+spacy
+scikit-learn
+
+# Interfaz simple
+streamlit
+
+# Variables de entorno (para API keys)
+python-dotenv
+
+# Opcional (si usas LLMs más adelante)
+openai
